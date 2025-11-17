@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Evernotes/static/css/main.61d10e37.css",
+    "main.js": "/Evernotes/static/js/main.7e146993.js",
+    "index.html": "/Evernotes/index.html",
+    "main.61d10e37.css.map": "/Evernotes/static/css/main.61d10e37.css.map",
+    "main.7e146993.js.map": "/Evernotes/static/js/main.7e146993.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.61d10e37.css",
+    "static/js/main.7e146993.js"
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Meeting Notes",
+    "description": "Discussion about project milestones and deadlines.",
+    "category": "Work",
+    "createdAt": "2025-01-12T09:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Grocery List",
+    "description": "Milk, eggs, bread, bananas, coffee.",
+    "category": "Personal",
+    "createdAt": "2025-01-13T10:30:00Z"
+  },
+  {
+    "id": 3,
+    "title": "App Idea",
+    "description": "A habit tracker with gamification and streaks.",
+    "category": "Ideas",
+    "createdAt": "2025-01-14T14:15:00Z"
+  }
+]
